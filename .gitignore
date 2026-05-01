@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Результаты парсинга (все output-папки)
+output*/
+output_*/
+
+# Медиафайлы
+media/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+
+# CSV-файлы с результатами
+*.csv
+!example.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи
+*.log
